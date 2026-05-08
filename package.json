@@ -1,0 +1,16 @@
+{
+  "name": "alexa-jarvis-gemini",
+  "version": "1.0.0",
+  "description": "Alexa Skill integrated with Gemini on Vercel",
+  "main": "api/skill.js",
+  "scripts": {
+    "start": "node api/skill.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.11.0",
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-express-adapter": "^2.14.0",
+    "express": "^4.19.2"
+  }
+}
